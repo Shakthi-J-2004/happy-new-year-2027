@@ -77,20 +77,46 @@ body {
   top: 22px;
   right: 22px;
   z-index: 10;
-  padding: 6px 13px;
+  padding: 6px 14px;
   border-radius: 999px;
   font-size: 0.7rem;
-  letter-spacing: 0.03em;
-  color: rgba(255, 238, 206, 0.74);
-  background: rgba(11, 20, 38, 0.36);
-  border: 1px solid rgba(255, 224, 174, 0.16);
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: #fff2d4;
+  background: rgba(18, 28, 48, 0.56);
+  border: 1px solid rgba(255, 214, 132, 0.62);
   backdrop-filter: blur(8px);
   pointer-events: none;
+  text-shadow: 0 0 10px rgba(255, 206, 112, 0.72);
+  box-shadow:
+    0 0 14px rgba(255, 198, 96, 0.45),
+    0 0 28px rgba(235, 152, 58, 0.28);
+  animation: tipGlow 1.5s ease-in-out infinite;
   transition: opacity 0.9s ease;
 }
 
 .sky-tip.fade-out {
   opacity: 0;
+  animation: none;
+}
+
+@keyframes tipGlow {
+  0%, 100% {
+    border-color: rgba(255, 224, 148, 0.92);
+    color: #fff8e8;
+    text-shadow: 0 0 14px rgba(255, 212, 118, 0.95);
+    box-shadow:
+      0 0 18px rgba(255, 204, 102, 0.68),
+      0 0 36px rgba(240, 158, 62, 0.42);
+  }
+  50% {
+    border-color: rgba(255, 206, 122, 0.34);
+    color: rgba(255, 236, 196, 0.78);
+    text-shadow: 0 0 5px rgba(255, 196, 98, 0.32);
+    box-shadow:
+      0 0 6px rgba(255, 190, 92, 0.18),
+      0 0 14px rgba(220, 134, 48, 0.12);
+  }
 }
 
 .page {
