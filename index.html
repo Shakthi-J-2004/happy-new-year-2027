@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiet Rooftop — New Year 2027</title>
+  <meta
+    name="description"
+    content="A hand-painted, Studio Ghibli-inspired interactive rooftop night scene overlooking a glowing city skyline and golden fireworks."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="stage" id="stage" aria-label="Interactive painted rooftop night scene with golden fireworks">
+    <canvas id="sceneCanvas"></canvas>
+
+    <!-- Subtle warm vignette for cinematic depth -->
+    <div class="vignette" aria-hidden="true"></div>
+
+    <!-- Centered Happy New Year 2027 greeting over the starry night sky -->
+    <div class="greeting-overlay visible pos-center" id="greetingOverlay" aria-live="polite">
+      <h1 class="greeting-title" id="greetingTitle">Happy New Year 2027</h1>
+    </div>
+
+    <!-- Prominent blinking themed CTA button with pointing arrows -->
+    <div class="cta-wrap" id="ctaWrap">
+      <div class="cta-arrows left" aria-hidden="true">
+        <span class="arrow">➜</span>
+        <span class="arrow">➜</span>
+      </div>
+
+      <a href="letter.html" class="click-me-btn" id="clickMeBtn">
+        <span class="btn-sparkle" aria-hidden="true">✦</span>
+        <span class="btn-label">Click Me</span>
+        <span class="btn-sparkle" aria-hidden="true">✦</span>
+      </a>
+
+      <div class="cta-arrows right" aria-hidden="true">
+        <span class="arrow">➜</span>
+        <span class="arrow">➜</span>
+      </div>
+    </div>
+
+    <!-- Very quiet top-left hint that fades out automatically -->
+    <div class="sky-hint" id="skyHint" aria-hidden="true">
+      Click sky for fireworks
+    </div>
+  </main>
+
+  <script src="scene.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
