@@ -27,6 +27,6 @@
 
   // Gently fade out the hint after a few seconds
   if (skyHint) {
-    setTimeout(() => skyHint.classList.add("fade-out"), 6000);
+    setTimeout(() => skyHint.classList.add("fade-out"), 7500);
   }
 })();
