@@ -123,6 +123,7 @@ body {
   position: relative;
   z-index: 3;
   min-height: 100vh;
+  min-height: 100dvh;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -236,17 +237,24 @@ body {
 
 @media (max-width: 600px) {
   .back-link {
-    top: 14px;
-    left: 14px;
-    padding: 7px 12px;
-    font-size: 0.74rem;
+    top: calc(14px + env(safe-area-inset-top, 0px));
+    left: 12px;
+    padding: 6px 11px;
+    font-size: 0.72rem;
   }
 
   .sky-tip {
-    display: none;
+    top: calc(14px + env(safe-area-inset-top, 0px));
+    right: 12px;
+    padding: 6px 11px;
+    font-size: 0.64rem;
+    max-width: calc(100vw - 165px);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
   }
 
   .page {
-    padding: 68px 14px 40px;
+    padding: 68px 14px calc(40px + env(safe-area-inset-bottom, 0px));
   }
 }
