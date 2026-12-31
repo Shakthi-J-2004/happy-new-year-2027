@@ -192,14 +192,6 @@ body {
 .letter-body p:nth-child(4) { animation-delay: 0.54s; }
 .letter-body p:nth-child(5) { animation-delay: 0.66s; }
 .letter-body p:nth-child(6) { animation-delay: 0.78s; }
-.letter-body p:nth-child(7) { animation-delay: 0.9s; }
-
-.saar-line {
-  padding: 6px 0 6px 16px;
-  background: transparent;
-  border-left: 3px solid rgba(255, 206, 122, 0.72);
-  color: #ffefcf;
-}
 
 .letter-closing {
   margin-top: 28px;
@@ -214,7 +206,7 @@ body {
     0 0 28px rgba(244, 185, 92, 0.42);
   opacity: 0;
   transform: translateY(10px);
-  animation: fadeLine 0.75s cubic-bezier(0.22, 1, 0.36, 1) 1.05s forwards;
+  animation: fadeLine 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.92s forwards;
 }
 
 @keyframes cardRise {
